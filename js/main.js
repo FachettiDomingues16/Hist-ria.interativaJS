@@ -39,11 +39,15 @@ function mostraResultado(){
   caixaPerguntas.textContent = "Em 2030 ...";
   textoResultado.textContent = historiaFinal;
   caixaAlternativas.textContent = "";
+  caixaResultado.classList.add("mostrar");
   botaoJogarNovamente.addEventListener("click", joaganovamente);
 }
 
 function joaganovamente(){
   atual = 0;
   historiaFinal = "";
+  caixaResultado.classList.remove("mostrar");
+  mostraAlternativas()
 }
+
 mostraPergunta();
